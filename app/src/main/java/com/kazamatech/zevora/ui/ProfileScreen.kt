@@ -317,7 +317,7 @@ fun SettingsSheet(st: AppState, onDismiss: () -> Unit) {
                         val sel = st.accent == a
                         Row(
                             Modifier.weight(1f).clip(RoundedCornerShape(16.dp)).background(if (sel) a.color.copy(alpha = 0.16f) else Z.Surface2)
-                                .clickable { st.setAccent(a) }.padding(14.dp),
+                                .clickable { st.updateAccent(a) }.padding(14.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
                             Box(Modifier.size(22.dp).clip(RoundedCornerShape(11.dp)).background(a.color))
