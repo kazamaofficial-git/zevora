@@ -9,6 +9,7 @@ local.properties
 .idea/
 *.iml
 # Server
-server/data/
+server/data/*
+!server/data/.gitkeep
 node_modules/
 .DS_Store
