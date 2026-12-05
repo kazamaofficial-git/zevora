@@ -87,7 +87,7 @@ class AppState(val ctx: Context, private val scope: CoroutineScope) {
         }
     }
 
-    fun setAccent(a: Accent) { accent = a; prefs.accent = a.id }
+    fun updateAccent(a: Accent) { accent = a; prefs.accent = a.id }
     fun setIntro(v: Boolean) { introOn = v; prefs.intro = v }
 
     /** @return false bila perpustakaan penuh. */
