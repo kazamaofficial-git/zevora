@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin Console — Zevora</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form id="login-form" autocomplete="on">
+    <h1>Zevora Admin</h1>
+    <label>Username<input name="username" autocomplete="username" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn primary" type="submit">Masuk</button>
+    <p class="err" id="login-err" role="alert"></p>
+  </form>
+</div>
+
+<div id="app" hidden>
+  <header class="bar">
+    <strong>Zevora Admin</strong>
+    <nav id="tabs">
+      <button data-tab="pending" class="on">Antrean <span id="n-pending" class="badge">0</span></button>
+      <button data-tab="keys">Semua key</button>
+      <button data-tab="create">Buat key</button>
+      <button data-tab="log">Log</button>
+    </nav>
+    <button id="logout" class="btn small">Keluar</button>
+  </header>
+  <main>
+    <section id="stats" class="stats"></section>
+    <section id="view"></section>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/admin/admin.js"></script>
+</body>
+</html>
