@@ -1,0 +1,13 @@
+{
+  "name": "zevora-server",
+  "version": "0.1.0-beta",
+  "description": "Zevora server: API lisensi, Admin Console, dan website download",
+  "private": true,
+  "main": "src/index.js",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node scripts/selftest.js",
+    "set-admin": "node scripts/set-admin.js"
+  }
+}
