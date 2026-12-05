@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+<meta name="robots" content="{{robots}}">
+<meta name="theme-color" content="#080A14">
+{{verify}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zevora">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{description}}">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:image" content="{{ogimage}}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{title}}">
+<meta name="twitter:description" content="{{description}}">
+<meta name="twitter:image" content="{{ogimage}}">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+{{jsonld}}
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="top">
+  <a class="brand" href="/" aria-label="Zevora, beranda">
+    <svg viewBox="0 0 100 100" width="28" height="28" aria-hidden="true"><use href="/img/emblem.svg#z"/></svg>
+    <span>Zevora</span>
+  </a>
+  <nav aria-label="Navigasi utama">
+    <a href="/" {{nav_home}}>Beranda</a>
+    <a href="/roles" {{nav_roles}}>Role</a>
+    <a href="/download" class="cta" {{nav_download}}>Download</a>
+  </nav>
+</header>
+<main id="main">
+{{content}}
+</main>
+<footer class="foot">
+  <div>
+    <strong>Zevora</strong>
+    <p>Next generation gaming space. Play beyond limits.</p>
+  </div>
+  <nav aria-label="Tautan footer">
+    <a href="/download">Download</a>
+    <a href="/roles">Role &amp; license</a>
+    <a href="{{telegram}}" rel="noopener">Telegram</a>
+    <a href="{{channel}}" rel="noopener">Channel</a>
+    <a href="{{github}}" rel="noopener">GitHub</a>
+    <a href="/privacy">Privasi</a>
+    <a href="/terms">Ketentuan</a>
+  </nav>
+  <small>&copy; {{year}} Kazama Tech</small>
+</footer>
+<script src="/js/main.js" defer></script>
+</body>
+</html>
